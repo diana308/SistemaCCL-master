@@ -1,0 +1,174 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\BlazorInputFile.0.2.0\build\BlazorInputFile.props" Condition="Exists('..\packages\BlazorInputFile.0.2.0\build\BlazorInputFile.props')" />
+  <Import Project="..\packages\MatBlazor.2.8.0\build\MatBlazor.props" Condition="Exists('..\packages\MatBlazor.2.8.0\build\MatBlazor.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{2827FDAF-6CAF-49D2-AA0C-93577B8C33B9}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>CCL.BusinessEntities</RootNamespace>
+    <AssemblyName>CCL.BusinessEntities</AssemblyName>
+    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AddressComponent.cs" />
+    <Compile Include="ApoyoConciliatorio.cs" />
+    <Compile Include="Asesoria.cs" />
+    <Compile Include="Asistencia.cs" />
+    <Compile Include="AsistenciaConciliacion.cs" />
+    <Compile Include="Audiencia.cs" />
+    <Compile Include="AudienciaJustificante.cs" />
+    <Compile Include="AuthorizeData.cs" />
+    <Compile Include="Bitacora.cs" />
+    <Compile Include="BitacoraBuzon.cs" />
+    <Compile Include="Bounds.cs" />
+    <Compile Include="Buzon.cs" />
+    <Compile Include="Conciliador.cs" />
+    <Compile Include="Contraparte.cs" />
+    <Compile Include="ContraparteConvenio.cs" />
+    <Compile Include="ContraparteNoConcilia.cs" />
+    <Compile Include="Convenio.cs" />
+    <Compile Include="ConvenioCheque.cs" />
+    <Compile Include="ConvenioDiferido.cs" />
+    <Compile Include="ConvenioEspecie.cs" />
+    <Compile Include="ConvenioOtro.cs" />
+    <Compile Include="CP.cs" />
+    <Compile Include="DiaInhabil.cs" />
+    <Compile Include="Digitalizacion.cs" />
+    <Compile Include="DigitalizacionPJ.cs" />
+    <Compile Include="Documento.cs" />
+    <Compile Include="Domicilio.cs" />
+    <Compile Include="EmpleadorRepresentante.cs" />
+    <Compile Include="Empresa.cs" />
+    <Compile Include="EmpresaDomicilio.cs" />
+    <Compile Include="Entidad.cs" />
+    <Compile Include="Enum.cs" />
+    <Compile Include="Escolaridad.cs" />
+    <Compile Include="EstadoCivil.cs" />
+    <Compile Include="EstatusAudiencia.cs" />
+    <Compile Include="EstatusNotificacion.cs" />
+    <Compile Include="EstatusSolicitud.cs" />
+    <Compile Include="Excepcion.cs" />
+    <Compile Include="Genero.cs" />
+    <Compile Include="Geometry.cs" />
+    <Compile Include="GiroEmpresa.cs" />
+    <Compile Include="GrupoVulnerable.cs" />
+    <Compile Include="Inegi.cs" />
+    <Compile Include="Localidad.cs" />
+    <Compile Include="LocalidadMX.cs" />
+    <Compile Include="Location.cs" />
+    <Compile Include="MotivoAsesoria.cs" />
+    <Compile Include="MotivoNoConciliacion.cs" />
+    <Compile Include="Multa.cs" />
+    <Compile Include="Municipio.cs" />
+    <Compile Include="Nacionalidad.cs" />
+    <Compile Include="NoConciliacion.cs" />
+    <Compile Include="NoLabora.cs" />
+    <Compile Include="Northeast.cs" />
+    <Compile Include="Notificacion.cs" />
+    <Compile Include="ObjetoConciliacion.cs" />
+    <Compile Include="Ocupacion.cs" />
+    <Compile Include="Pago.cs" />
+    <Compile Include="PagoDiferido.cs" />
+    <Compile Include="Pais.cs" />
+    <Compile Include="Parametro.cs" />
+    <Compile Include="Patron.cs" />
+    <Compile Include="Persona.cs" />
+    <Compile Include="PersonaDomicilio.cs" />
+    <Compile Include="Personalidad.cs" />
+    <Compile Include="PrecapturaContraparte.cs" />
+    <Compile Include="PrecapturaSolicitud.cs" />
+    <Compile Include="Prescripcion.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RamaEmpresa.cs" />
+    <Compile Include="Ratificacion.cs" />
+    <Compile Include="RegimenJuridico.cs" />
+    <Compile Include="Representante.cs" />
+    <Compile Include="RepresentanteAcredita.cs" />
+    <Compile Include="RepresentanteEmpresa.cs" />
+    <Compile Include="RepresentanteSolicitud.cs" />
+    <Compile Include="Respuesta.cs" />
+    <Compile Include="Result.cs" />
+    <Compile Include="Rol.cs" />
+    <Compile Include="Root.cs" />
+    <Compile Include="Sala.cs" />
+    <Compile Include="Sede.cs" />
+    <Compile Include="SedeMunicipio.cs" />
+    <Compile Include="Sindicato.cs" />
+    <Compile Include="Solicitante.cs" />
+    <Compile Include="Solicitud.cs" />
+    <Compile Include="SolicitudTemporal.cs" />
+    <Compile Include="Southwest.cs" />
+    <Compile Include="Sujeto.cs" />
+    <Compile Include="SysColor.cs" />
+    <Compile Include="Testigo.cs" />
+    <Compile Include="TipoAsesoria.cs" />
+    <Compile Include="TipoConflicto.cs" />
+    <Compile Include="TipoConvenio.cs" />
+    <Compile Include="TipoDocumento.cs" />
+    <Compile Include="TipoIdentificacion.cs" />
+    <Compile Include="TipoMotivacion.cs" />
+    <Compile Include="TipoNotificacion.cs" />
+    <Compile Include="TipoPago.cs" />
+    <Compile Include="TipoSujeto.cs" />
+    <Compile Include="TipoVialidad.cs" />
+    <Compile Include="Usuario.cs" />
+    <Compile Include="UsuarioSala.cs" />
+    <Compile Include="UsuarioSesion.cs" />
+    <Compile Include="Viewport.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CCL.ResourceAccess\CCL.ResourceAccess.csproj">
+      <Project>{b281ecea-7f21-449d-af43-9a7ea7ce33ca}</Project>
+      <Name>CCL.ResourceAccess</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <None Include="Properties\launchSettings.json" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Este proyecto hace referencia a los paquetes NuGet que faltan en este equipo. Use la restauración de paquetes NuGet para descargarlos. Para obtener más información, consulte http://go.microsoft.com/fwlink/?LinkID=322105. El archivo que falta es {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\MatBlazor.2.8.0\build\MatBlazor.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\MatBlazor.2.8.0\build\MatBlazor.props'))" />
+    <Error Condition="!Exists('..\packages\BlazorInputFile.0.2.0\build\BlazorInputFile.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\BlazorInputFile.0.2.0\build\BlazorInputFile.props'))" />
+  </Target>
+</Project>

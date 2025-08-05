@@ -1,0 +1,243 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\..\packages\BlazorInputFile.0.2.0\build\BlazorInputFile.props" Condition="Exists('..\..\packages\BlazorInputFile.0.2.0\build\BlazorInputFile.props')" />
+  <Import Project="..\..\packages\MatBlazor.2.8.0\build\MatBlazor.props" Condition="Exists('..\..\packages\MatBlazor.2.8.0\build\MatBlazor.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{79870FF2-639D-427F-9CEF-4DC3B2BE0A56}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>F.IO</RootNamespace>
+    <AssemblyName>F.IO</AssemblyName>
+    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <UpgradeBackupLocation />
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <TargetFrameworkProfile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Printing">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Compression\BZip2\BZip2.cs" />
+    <Compile Include="Compression\BZip2\BZip2Constants.cs" />
+    <Compile Include="Compression\BZip2\BZip2Exception.cs" />
+    <Compile Include="Compression\BZip2\BZip2InputStream.cs" />
+    <Compile Include="Compression\BZip2\BZip2OutputStream.cs" />
+    <Compile Include="Compression\Checksums\Adler32.cs" />
+    <Compile Include="Compression\Checksums\Crc32.cs" />
+    <Compile Include="Compression\Checksums\IChecksum.cs" />
+    <Compile Include="Compression\Checksums\StrangeCRC.cs" />
+    <Compile Include="Compression\Core\CompletedFileHandler.cs" />
+    <Compile Include="Compression\Core\DirectoryEventArgs.cs" />
+    <Compile Include="Compression\Core\DirectoryFailureHandler.cs" />
+    <Compile Include="Compression\Core\ExtendedPathFilter.cs" />
+    <Compile Include="Compression\Core\FileFailureHandler.cs" />
+    <Compile Include="Compression\Core\FileSystemScanner.cs" />
+    <Compile Include="Compression\Core\INameTransform.cs" />
+    <Compile Include="Compression\Core\IScanFilter.cs" />
+    <Compile Include="Compression\Core\NameAndSizeFilter.cs" />
+    <Compile Include="Compression\Core\NameFilter.cs" />
+    <Compile Include="Compression\Core\PathFilter.cs" />
+    <Compile Include="Compression\Core\ProcessDirectoryHandler.cs" />
+    <Compile Include="Compression\Core\ProcessFileHandler.cs" />
+    <Compile Include="Compression\Core\ProgressEventArgs.cs" />
+    <Compile Include="Compression\Core\ProgressHandler.cs" />
+    <Compile Include="Compression\Core\ScanEventArgs.cs" />
+    <Compile Include="Compression\Core\ScanFailureEventArgs.cs" />
+    <Compile Include="Compression\Core\StreamUtils.cs" />
+    <Compile Include="Compression\Core\WindowsPathUtils.cs" />
+    <Compile Include="Compression\Encryption\PkzipClassic.cs" />
+    <Compile Include="Compression\Encryption\PkzipClassicCryptoBase.cs" />
+    <Compile Include="Compression\Encryption\PkzipClassicDecryptCryptoTransform.cs" />
+    <Compile Include="Compression\Encryption\PkzipClassicEncryptCryptoTransform.cs" />
+    <Compile Include="Compression\Encryption\PkzipClassicManaged.cs" />
+    <Compile Include="Compression\GZip\GZipConstants.cs" />
+    <Compile Include="Compression\GZip\GZipException.cs" />
+    <Compile Include="Compression\GZip\GZipInputStream.cs" />
+    <Compile Include="Compression\GZip\GZipOutputStream.cs" />
+    <Compile Include="Compression\SharpZipBaseException.cs" />
+    <Compile Include="Compression\Tar\InvalidHeaderException.cs" />
+    <Compile Include="Compression\Tar\ProgressMessageHandler.cs" />
+    <Compile Include="Compression\Tar\TarArchive.cs" />
+    <Compile Include="Compression\Tar\TarBuffer.cs" />
+    <Compile Include="Compression\Tar\TarEntry.cs" />
+    <Compile Include="Compression\Tar\TarException.cs" />
+    <Compile Include="Compression\Tar\TarHeader.cs" />
+    <Compile Include="Compression\Tar\TarInputStream.cs" />
+    <Compile Include="Compression\Tar\TarOutputStream.cs" />
+    <Compile Include="Compression\Zip\BaseArchiveStorage.cs" />
+    <Compile Include="Compression\Zip\CompressionMethod.cs" />
+    <Compile Include="Compression\Zip\Compression\Deflater.cs" />
+    <Compile Include="Compression\Zip\Compression\DeflaterConstants.cs" />
+    <Compile Include="Compression\Zip\Compression\DeflaterEngine.cs" />
+    <Compile Include="Compression\Zip\Compression\DeflaterHuffman.cs" />
+    <Compile Include="Compression\Zip\Compression\DeflaterPending.cs" />
+    <Compile Include="Compression\Zip\Compression\DeflateStrategy.cs" />
+    <Compile Include="Compression\Zip\ExtractZIP.cs" />
+    <Compile Include="Compression\Zip\Compression\Inflater.cs" />
+    <Compile Include="Compression\Zip\Compression\InflaterDynHeader.cs" />
+    <Compile Include="Compression\Zip\Compression\InflaterHuffmanTree.cs" />
+    <Compile Include="Compression\Zip\Compression\PendingBuffer.cs" />
+    <Compile Include="Compression\Zip\Compression\Streams\DeflaterOutputStream.cs" />
+    <Compile Include="Compression\Zip\Compression\Streams\InflaterInputBuffer.cs" />
+    <Compile Include="Compression\Zip\Compression\Streams\InflaterInputStream.cs" />
+    <Compile Include="Compression\Zip\Compression\Streams\OutputWindow.cs" />
+    <Compile Include="Compression\Zip\Compression\Streams\StreamManipulator.cs" />
+    <Compile Include="Compression\Zip\DescriptorData.cs" />
+    <Compile Include="Compression\Zip\DiskArchiveStorage.cs" />
+    <Compile Include="Compression\Zip\DynamicDiskDataSource.cs" />
+    <Compile Include="Compression\Zip\EncryptionAlgorithm.cs" />
+    <Compile Include="Compression\Zip\EntryPatchData.cs" />
+    <Compile Include="Compression\Zip\ExtendedUnixData.cs" />
+    <Compile Include="Compression\Zip\FastZip.cs" />
+    <Compile Include="Compression\Zip\FastZipEvents.cs" />
+    <Compile Include="Compression\Zip\FileUpdateMode.cs" />
+    <Compile Include="Compression\Zip\GeneralBitFlags.cs" />
+    <Compile Include="Compression\Zip\HostSystemID.cs" />
+    <Compile Include="Compression\Zip\IArchiveStorage.cs" />
+    <Compile Include="Compression\Zip\IDynamicDataSource.cs" />
+    <Compile Include="Compression\Zip\IEntryFactory.cs" />
+    <Compile Include="Compression\Zip\IStaticDataSource.cs" />
+    <Compile Include="Compression\Zip\ITaggedData.cs" />
+    <Compile Include="Compression\Zip\ITaggedDataFactory.cs" />
+    <Compile Include="Compression\Zip\KeysRequiredEventArgs.cs" />
+    <Compile Include="Compression\Zip\MemoryArchiveStorage.cs" />
+    <Compile Include="Compression\Zip\NTTaggedData.cs" />
+    <Compile Include="Compression\Zip\RawTaggedData.cs" />
+    <Compile Include="Compression\Zip\StaticDiskDataSource.cs" />
+    <Compile Include="Compression\Zip\TestOperation.cs" />
+    <Compile Include="Compression\Zip\TestStatus.cs" />
+    <Compile Include="Compression\Zip\TestStrategy.cs" />
+    <Compile Include="Compression\Zip\UseZip64.cs" />
+    <Compile Include="Compression\Zip\WindowsNameTransform.cs" />
+    <Compile Include="Compression\Zip\ZipConstants.cs" />
+    <Compile Include="Compression\Zip\ZipEntry.cs" />
+    <Compile Include="Compression\Zip\ZipEntryFactory.cs" />
+    <Compile Include="Compression\Zip\ZipException.cs" />
+    <Compile Include="Compression\Zip\ZipExtraData.cs" />
+    <Compile Include="Compression\Zip\ZipFile.cs" />
+    <Compile Include="Compression\Zip\ZipHelperStream.cs" />
+    <Compile Include="Compression\Zip\ZipInputStream.cs" />
+    <Compile Include="Compression\Zip\ZipNameTransform.cs" />
+    <Compile Include="Compression\Zip\ZipOutputStream.cs" />
+    <Compile Include="Compression\Zip\ZipTestResultHandler.cs" />
+    <Compile Include="COM\SerialPort.cs" />
+    <Compile Include="FileSystem\Directory.cs" />
+    <Compile Include="FileSystem\File.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Texto\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <None Include="Properties\launchSettings.json" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <PropertyGroup>
+    <PostBuildEvent>
+    </PostBuildEvent>
+  </PropertyGroup>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Este proyecto hace referencia a los paquetes NuGet que faltan en este equipo. Use la restauración de paquetes NuGet para descargarlos. Para obtener más información, consulte http://go.microsoft.com/fwlink/?LinkID=322105. El archivo que falta es {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\..\packages\MatBlazor.2.8.0\build\MatBlazor.props')" Text="$([System.String]::Format('$(ErrorText)', '..\..\packages\MatBlazor.2.8.0\build\MatBlazor.props'))" />
+    <Error Condition="!Exists('..\..\packages\BlazorInputFile.0.2.0\build\BlazorInputFile.props')" Text="$([System.String]::Format('$(ErrorText)', '..\..\packages\BlazorInputFile.0.2.0\build\BlazorInputFile.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

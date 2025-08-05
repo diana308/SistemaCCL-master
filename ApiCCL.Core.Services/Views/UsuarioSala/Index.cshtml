@@ -1,0 +1,59 @@
+﻿@model IEnumerable<CCL.Core.BusinessEntities.UsuarioSala>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Activo)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.UsuarioCaptura)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.FechaCaptura)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.UsuarioModifico)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.FechaModifico)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Activo)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.UsuarioCaptura)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.FechaCaptura)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.UsuarioModifico)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.FechaModifico)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.UsuarioSalaID">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.UsuarioSalaID">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.UsuarioSalaID">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

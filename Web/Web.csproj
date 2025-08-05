@@ -1,0 +1,78 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net5.0</TargetFramework>
+    <UserSecretsId>fa8a9728-f061-4ae8-adfd-2bc7d0797f5e</UserSecretsId>
+    <NoWin32Manifest>true</NoWin32Manifest>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Startup.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Remove="Shared\RdzenFooter.razor" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="Shared\WhatsApp Image 2022-08-26 at 8.49.58 AM.jpeg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Azure.Storage.Blobs" Version="12.12.0" />
+    <PackageReference Include="Blazored.LocalStorage" Version="3.0.0" />
+    <PackageReference Include="Blazored.Modal" Version="6.0.1" />
+    <PackageReference Include="BlazorInputFile" Version="0.2.0" />
+    <PackageReference Include="Freeware.Pdf2Png" Version="1.0.1" />
+    <PackageReference Include="Gma.QrCodeNet" Version="0.4.1.2" />
+    <PackageReference Include="iTextSharp.LGPLv2.Core" Version="1.7.1" />
+    <PackageReference Include="MatBlazor" Version="2.8.0" />
+    <PackageReference Include="Microsoft.AspNetCore.DataProtection" Version="9.0.0" />
+    <PackageReference Include="Microsoft.IdentityModel.Tokens" Version="6.20.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="12.0.3" />
+    <PackageReference Include="Newtonsoft.Json.Bson" Version="1.0.2" />
+    <PackageReference Include="Radzen.Blazor" Version="4.1.10" />
+    <PackageReference Include="RestSharp" Version="108.0.3" />
+    <PackageReference Include="SpreadsheetLight" Version="3.5.0" />
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="6.20.0" />
+    <PackageReference Include="System.Net.Http.Json" Version="5.0.0" />
+    <PackageReference Include="System.Text.Json" Version="5.0.1" />
+
+          
+    
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ApiCCL.Core.Services\ApiCCL.Core.Services.csproj" />
+    <ProjectReference Include="..\CCL.BusinessEntities\CCL.BusinessEntities.csproj" />
+    <ProjectReference Include="..\CCL.BusinessLogic\CCL.BusinessLogic.csproj" />
+    <ProjectReference Include="..\CCL.Core.BusinessEntities\CCL.Core.BusinessEntities.csproj" />
+    <ProjectReference Include="..\CCL.Core.Services\CCL.Core.Services.csproj" />
+    <ProjectReference Include="..\CCL.ResourceAccess\CCL.ResourceAccess.csproj" />
+    <ProjectReference Include="..\Framework\F.Data\F.Data.csproj" />
+    <ProjectReference Include="..\Framework\F.Text\F.Text.csproj" />
+    <ProjectReference Include="..\Framework\F\F.csproj" />
+    <ProjectReference Include="..\Framework\IO\F.IO.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="Shared\RdzenFooter.razor" />
+  </ItemGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'Debug'">
+    <TypeScriptTarget>ES5</TypeScriptTarget>
+    <TypeScriptJSXEmit>React</TypeScriptJSXEmit>
+    <TypeScriptModuleKind />
+    <TypeScriptCompileOnSaveEnabled>True</TypeScriptCompileOnSaveEnabled>
+    <TypeScriptNoImplicitAny>False</TypeScriptNoImplicitAny>
+    <TypeScriptRemoveComments>False</TypeScriptRemoveComments>
+    <TypeScriptOutFile />
+    <TypeScriptOutDir />
+    <TypeScriptGeneratesDeclarations>False</TypeScriptGeneratesDeclarations>
+    <TypeScriptNoEmitOnError>True</TypeScriptNoEmitOnError>
+    <TypeScriptSourceMap>True</TypeScriptSourceMap>
+    <TypeScriptMapRoot />
+    <TypeScriptSourceRoot />
+  </PropertyGroup>
+
+</Project>

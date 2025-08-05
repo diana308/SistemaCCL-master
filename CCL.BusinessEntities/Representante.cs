@@ -1,0 +1,39 @@
+﻿
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace CCL.BusinessEntities
+{
+    //Representante de Empresa
+    public class Representante
+    {
+        public Int64 RepresentanteID { get; set; }
+        public string Nombre { get; set; }
+        public string PrimerApellido { get; set; }
+        public string SegundoApellido { get; set; }
+
+        public string NombreCompleto { get; set; }
+
+        public Empresa Empresa { get; set; }
+
+        //Catalogo de Personalidad Jurídica
+        public Personalidad Personalidad { get; set; }
+        public Sede Sede { get; set; }
+        public String UsuarioCaptura { get; set; }
+        public DateTime FechaCaptura { get; set; }
+
+        public String UsuarioModifico { get; set; }
+
+        public DateTime FechaModifico { get; set; }
+
+        public Int16 Activo { get; set; }
+        public TipoIdentificacion TipoIdentificacion { get; set; }
+        public string NumeroIdentificacion { get; set; }
+        public RepresentanteAcredita RepresentanteAcredita { get; set; }
+        public RepresentanteAcredita[] LstRepresentanteAcredita { get; set; }
+        public String Observacion { get; set; }
+    }
+}

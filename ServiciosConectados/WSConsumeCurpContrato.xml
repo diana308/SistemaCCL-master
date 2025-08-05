@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://tempuri.org/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:element name="ConsultaPorDatos">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Nombre" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="PrimerApellido" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="SegundoApellido" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Sexo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FechaNacimiento" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ConsultaPorDatosResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ConsultaPorDatosResult" type="tns:DatosCurp" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="DatosCurp">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="statusOper" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="message" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="TipoError" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CodigoError" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CURP" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="nombres" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="sexo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="fechNac" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="nacionalidad" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="docProbatorio" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="anioReg" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="foja" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="tomo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="libro" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="numActa" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="numEntidadReg" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cveMunicipioReg" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="NumRegExtranjeros" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="FolioCarta" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cveEntidadNac" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="cveEntidadEmisora" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="statusCurp" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CurpRenapo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Nombre" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PrimerApellido" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SegundoApellido" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="fecha" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="tipoTransaccion" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="ConsultaPorCurp">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Curp" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ConsultaPorCurpResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ConsultaPorCurpResult" type="tns:DatosCurp" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GeneraCurp">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Nombre" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="PrimerApellido" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="SegundoApellido" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Sexo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FechaNacimiento" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="Estado" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GeneraCurpResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GeneraCurpResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="ConsultaPorDatosSoapIn">
+    <wsdl:part name="parameters" element="tns:ConsultaPorDatos" />
+  </wsdl:message>
+  <wsdl:message name="ConsultaPorDatosSoapOut">
+    <wsdl:part name="parameters" element="tns:ConsultaPorDatosResponse" />
+  </wsdl:message>
+  <wsdl:message name="ConsultaPorCurpSoapIn">
+    <wsdl:part name="parameters" element="tns:ConsultaPorCurp" />
+  </wsdl:message>
+  <wsdl:message name="ConsultaPorCurpSoapOut">
+    <wsdl:part name="parameters" element="tns:ConsultaPorCurpResponse" />
+  </wsdl:message>
+  <wsdl:message name="GeneraCurpSoapIn">
+    <wsdl:part name="parameters" element="tns:GeneraCurp" />
+  </wsdl:message>
+  <wsdl:message name="GeneraCurpSoapOut">
+    <wsdl:part name="parameters" element="tns:GeneraCurpResponse" />
+  </wsdl:message>
+  <wsdl:portType name="WSConsumeCurpSoap">
+    <wsdl:operation name="ConsultaPorDatos">
+      <wsdl:input message="tns:ConsultaPorDatosSoapIn" />
+      <wsdl:output message="tns:ConsultaPorDatosSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ConsultaPorCurp">
+      <wsdl:input message="tns:ConsultaPorCurpSoapIn" />
+      <wsdl:output message="tns:ConsultaPorCurpSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GeneraCurp">
+      <wsdl:input message="tns:GeneraCurpSoapIn" />
+      <wsdl:output message="tns:GeneraCurpSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="WSConsumeCurpSoap" type="tns:WSConsumeCurpSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="ConsultaPorDatos">
+      <soap:operation soapAction="http://tempuri.org/ConsultaPorDatos" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ConsultaPorCurp">
+      <soap:operation soapAction="http://tempuri.org/ConsultaPorCurp" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GeneraCurp">
+      <soap:operation soapAction="http://tempuri.org/GeneraCurp" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="WSConsumeCurpSoap12" type="tns:WSConsumeCurpSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="ConsultaPorDatos">
+      <soap12:operation soapAction="http://tempuri.org/ConsultaPorDatos" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ConsultaPorCurp">
+      <soap12:operation soapAction="http://tempuri.org/ConsultaPorCurp" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GeneraCurp">
+      <soap12:operation soapAction="http://tempuri.org/GeneraCurp" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="WSConsumeCurp">
+    <wsdl:port name="WSConsumeCurpSoap" binding="tns:WSConsumeCurpSoap">
+      <soap:address location="https://dgdp.guanajuato.gob.mx:8070/WSConsumeCurp/WSConsumeCurp.asmx" />
+    </wsdl:port>
+    <wsdl:port name="WSConsumeCurpSoap12" binding="tns:WSConsumeCurpSoap12">
+      <soap12:address location="https://dgdp.guanajuato.gob.mx:8070/WSConsumeCurp/WSConsumeCurp.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

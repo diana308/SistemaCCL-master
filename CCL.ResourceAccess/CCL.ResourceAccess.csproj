@@ -1,0 +1,148 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\BlazorInputFile.0.2.0\build\BlazorInputFile.props" Condition="Exists('..\packages\BlazorInputFile.0.2.0\build\BlazorInputFile.props')" />
+  <Import Project="..\packages\MatBlazor.2.8.0\build\MatBlazor.props" Condition="Exists('..\packages\MatBlazor.2.8.0\build\MatBlazor.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{B281ECEA-7F21-449D-AF43-9A7EA7CE33CA}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>CCL.ResourceAccess</RootNamespace>
+    <AssemblyName>CCL.ResourceAccess</AssemblyName>
+    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Procedures\uspApoyoConciliatorio.cs" />
+    <Compile Include="Procedures\uspAsesoria.cs" />
+    <Compile Include="Procedures\uspBitacora.cs" />
+    <Compile Include="Procedures\uspBitacoraBuzon.cs" />
+    <Compile Include="Procedures\uspConciliador.cs" />
+    <Compile Include="Procedures\uspContraparteConvenio.cs" />
+    <Compile Include="Procedures\uspContraparteNoConcilia.cs" />
+    <Compile Include="Procedures\uspConvenio.cs" />
+    <Compile Include="Procedures\uspConvenioCheque.cs" />
+    <Compile Include="Procedures\uspConvenioDiferido.cs" />
+    <Compile Include="Procedures\uspConvenioEspecie.cs" />
+    <Compile Include="Procedures\uspCP.cs" />
+    <Compile Include="Procedures\uspDiaInhabil.cs" />
+    <Compile Include="Procedures\uspAudiencia.cs" />
+    <Compile Include="Procedures\uspBuzon.cs" />
+    <Compile Include="Procedures\uspContraparte.cs" />
+    <Compile Include="Procedures\uspDigitalizacion.cs" />
+    <Compile Include="Procedures\uspDomicilio.cs" />
+    <Compile Include="Procedures\uspEmpresa.cs" />
+    <Compile Include="Procedures\uspEmpresaDomicilio.cs" />
+    <Compile Include="Procedures\uspEntidad.cs" />
+    <Compile Include="Procedures\uspEscolaridad.cs" />
+    <Compile Include="Procedures\uspEstadoCivil.cs" />
+    <Compile Include="Procedures\uspEstatusAudiencia.cs" />
+    <Compile Include="Procedures\uspExcepcion.cs" />
+    <Compile Include="Procedures\uspGrupoVulnerable.cs" />
+    <Compile Include="Procedures\uspLocalidad.cs" />
+    <Compile Include="Procedures\uspLocalidadMX.cs" />
+    <Compile Include="Procedures\uspMotivoAsesoria.cs" />
+    <Compile Include="Procedures\uspMotivoNoConciliacion.cs" />
+    <Compile Include="Procedures\uspMunicipio.cs" />
+    <Compile Include="Procedures\uspNacionalidad.cs" />
+    <Compile Include="Procedures\uspNoConciliacion.cs" />
+    <Compile Include="Procedures\uspNoLabora.cs" />
+    <Compile Include="Procedures\uspNotificacion.cs" />
+    <Compile Include="Procedures\uspNotificacionAux.cs" />
+    <Compile Include="Procedures\uspObjetoConciliacion.cs" />
+    <Compile Include="Procedures\uspOcupacion.cs" />
+    <Compile Include="Procedures\uspPagoDiferido.cs" />
+    <Compile Include="Procedures\uspPais.cs" />
+    <Compile Include="Procedures\uspParametro.cs" />
+    <Compile Include="Procedures\uspPersona.cs" />
+    <Compile Include="Procedures\uspPersonaDomicilio.cs" />
+    <Compile Include="Procedures\uspPrecapturaContraparte.cs" />
+    <Compile Include="Procedures\uspPrecapturaSolicitud.cs" />
+    <Compile Include="Procedures\uspRamaEmpresa.cs" />
+    <Compile Include="Procedures\uspRatificacion.cs" />
+    <Compile Include="Procedures\uspRegimenJuridico.cs" />
+    <Compile Include="Procedures\uspEstatusSolicitud.cs" />
+    <Compile Include="Procedures\uspRepresentanteAcredita.cs" />
+    <Compile Include="Procedures\uspRepresentante.cs" />
+    <Compile Include="Procedures\uspRepresentanteSolicitud.cs" />
+    <Compile Include="Procedures\uspRol.cs" />
+    <Compile Include="Procedures\uspSala.cs" />
+    <Compile Include="Procedures\uspSede.cs" />
+    <Compile Include="Procedures\uspSolicitante.cs" />
+    <Compile Include="Procedures\uspSolicitud.cs" />
+    <Compile Include="Procedures\uspSolicitudTemporal.cs" />
+    <Compile Include="Procedures\uspTestigo.cs" />
+    <Compile Include="Procedures\uspTipoConflicto.cs" />
+    <Compile Include="Procedures\uspTipoConvenio.cs" />
+    <Compile Include="Procedures\uspTipoDocumento.cs" />
+    <Compile Include="Procedures\uspTipoIdentificacion.cs" />
+    <Compile Include="Procedures\uspTipoPago.cs" />
+    <Compile Include="Procedures\uspTipoSujeto.cs" />
+    <Compile Include="Procedures\uspTipoVialidad.cs" />
+    <Compile Include="Procedures\uspUsuario.cs" />
+    <Compile Include="Procedures\uspUsuarioSala.cs" />
+    <Compile Include="Transaction.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Procedures\uspGiroEmpresa.cs" />
+    <Compile Include="uspTipoAsesoria.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Framework\F.Data\F.Data.csproj">
+      <Project>{857c2dac-8677-4a06-8359-1e5217393579}</Project>
+      <Name>F.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Framework\F\F.csproj">
+      <Project>{a7441ed8-74d9-43a4-a4b7-14934e1014c0}</Project>
+      <Name>F</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Framework\ResourceAccess.SQL\ResourceAccess.SQL.csproj">
+      <Project>{62a7b0ab-105e-4033-8d9a-923ef25e4510}</Project>
+      <Name>ResourceAccess.SQL</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <None Include="Properties\launchSettings.json" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Este proyecto hace referencia a los paquetes NuGet que faltan en este equipo. Use la restauración de paquetes NuGet para descargarlos. Para obtener más información, consulte http://go.microsoft.com/fwlink/?LinkID=322105. El archivo que falta es {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\MatBlazor.2.8.0\build\MatBlazor.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\MatBlazor.2.8.0\build\MatBlazor.props'))" />
+    <Error Condition="!Exists('..\packages\BlazorInputFile.0.2.0\build\BlazorInputFile.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\BlazorInputFile.0.2.0\build\BlazorInputFile.props'))" />
+  </Target>
+</Project>

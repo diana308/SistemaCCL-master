@@ -1,0 +1,110 @@
+﻿@page "/"
+@namespace SistemaCCL.Pages
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SistemaCCL</title>
+    <base href="~/" />
+
+    <!-- Estilos principales -->
+    <link rel="stylesheet" href="css/bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/site.css" />
+
+    <!-- Radzen -->
+    <link rel="stylesheet" href="_content/Radzen.Blazor/css/default-base.css">
+    <link rel="stylesheet" href="_content/Radzen.Blazor/css/default.css">
+
+    <!-- MatBlazor -->
+    <link href="_content/MatBlazor/dist/matBlazor.css" rel="stylesheet" />
+
+    <!-- Blazored Modal -->
+    <link href="_content/Blazored.Modal/blazored-modal.css" rel="stylesheet" />
+
+    <!-- BlazorPro Spinkit -->
+    <link href="_content/BlazorPro.Spinkit/spinkit.min.css" rel="stylesheet" />
+
+    <!-- DataTables -->
+    <link href="css/datatable/jquery.dataTables.min.css" rel="stylesheet" />
+
+    <!-- Scripts de compatibilidad en navegadores antiguos -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/core-js/3.32.2/minified.js"></script>
+
+</head>
+<body>
+    <RadzenNotification />
+    <app>
+        <component type="typeof(App)" render-mode="ServerPrerendered" />
+        <persist-component-state />
+    </app>
+
+
+
+    <!-- Scripts principales de Blazor -->
+    <script src="_framework/blazor.server.js"></script>
+    <script src="_content/Radzen.Blazor/Radzen.Blazor.js"></script>
+    <script src="_content/MatBlazor/dist/matBlazor.js"></script>
+    <script src="_content/BlazorInputFile/inputfile.js"></script> <!-- checar s se usa o no -->
+
+    <script>
+        Blazor.defaultReconnectionHandler._reconnectCallback = function (d) {
+            console.log('La reconexión fue exitosa, pero no recargaremos la página.');
+        }
+    </script>
+
+    <!-- Inicialización de DataTables -->
+    <script>
+        window.initializeDataTable = function initializeDataTable(table) {
+            $(document).ready(function () {
+                $(table).DataTable();
+            });
+        }
+    </script>
+
+    <!-- Scripts para mapas -->
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAmgobOOQ0EEbh7sgM_hk8GGymRgumGA3Y&callback=initMap&libraries=&v=weekly" async></script>
+    
+
+    <script src="~/js/FuncionesMapa.js"></script>
+
+
+    <!-- Obtener IP del usuario  -->
+    <script>
+        window.getIpAddress = () => {
+            return fetch('https://jsonip.com/')
+                .then((response) => response.json())
+                .then((data) => {
+                    return data.ip
+                })
+        }
+    </script>
+
+    <!-- Scripts auxiliares  -->
+    <script src="~/js/pdfAction.js"></script>
+    <script src="~/js/jquery-3.3.1.slim.min.js" crossorigin="anonymous"></script> @*no lo cargaba*@
+    <script src="~/js/popper.min.js" crossorigin="anonymous"></script>
+    <script src="~/js/bootstrap.min.js" crossorigin="anonymous"></script>
+    <script type="text/javascript" src="scripts/datatable/js/jquery.dataTables.js"></script>
+
+    <!-- Manejo de errores de Blazor -->
+    <div id="blazor-error-ui">
+        <environment include="Staging,Production">Recargar.</environment>
+        <environment include="Development">Recargar.</environment>
+        <a href="" class="reload">Reload</a>
+        <a class="dismiss">🗙</a>
+    </div>
+
+    <!-- Modal de reconexión de Blazor -->
+    <div id="components-reconnect-modal" class="my-reconnect-modal components-reconnect-hide">
+        <div class="show"><p></p></div>
+        <div class="failed"><p></p></div>
+        <div class="rejected"><p></p></div>
+    </div>
+</body>
+</html>

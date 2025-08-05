@@ -1,0 +1,286 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\..\packages\BlazorInputFile.0.2.0\build\BlazorInputFile.props" Condition="Exists('..\..\packages\BlazorInputFile.0.2.0\build\BlazorInputFile.props')" />
+  <Import Project="..\..\packages\MatBlazor.2.8.0\build\MatBlazor.props" Condition="Exists('..\..\packages\MatBlazor.2.8.0\build\MatBlazor.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{A7441ED8-74D9-43A4-A4B7-14934E1014C0}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>F</RootNamespace>
+    <AssemblyName>F</AssemblyName>
+    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <UpgradeBackupLocation />
+    <PublishUrl>http://localhost/F/</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Web</InstallFrom>
+    <UpdateEnabled>true</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>true</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <TargetFrameworkProfile />
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>x86</PlatformTarget>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DiffieHellman">
+      <HintPath>..\DiffieHellman.dll</HintPath>
+    </Reference>
+    <Reference Include="Org.Mentalis.Security">
+      <HintPath>bin\Debug\Org.Mentalis.Security.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.DirectoryServices.AccountManagement">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Net\ActiveDirectory\AuthenticationResult.cs" />
+    <Compile Include="Net\ActiveDirectory\Query.cs" />
+    <Compile Include="Net\ActiveDirectory\Validations.cs" />
+    <Compile Include="Net\ClientServer\ClientBase.cs" />
+    <Compile Include="Net\ClientServer\ClientInfo.cs" />
+    <Compile Include="Net\ClientServer\Delegates.cs" />
+    <Compile Include="Net\ClientServer\INPClient.cs" />
+    <Compile Include="Net\ClientServer\INPServer.cs" />
+    <Compile Include="Net\ClientServer\NetworkEventArgs.cs" />
+    <Compile Include="Net\ClientServer\ServerBase.cs" />
+    <Compile Include="Net\DataStageServer\DataStageServer.cs" />
+    <Compile Include="Net\Protocols\FTP.cs" />
+    <Compile Include="Net\Protocols\rexec.cs" />
+    <Compile Include="Net\Protocols\Scp.cs" />
+    <Compile Include="Net\Protocols\SSH\Buffer.cs" />
+    <Compile Include="Net\Protocols\SSH\Channel.cs" />
+    <Compile Include="Net\Protocols\SSH\ChannelDirectTCPIP.cs" />
+    <Compile Include="Net\Protocols\SSH\ChannelExec.cs" />
+    <Compile Include="Net\Protocols\SSH\ChannelForwardedTCPIP.cs" />
+    <Compile Include="Net\Protocols\SSH\ChannelSession.cs" />
+    <Compile Include="Net\Protocols\SSH\ChannelSftp.cs" />
+    <Compile Include="Net\Protocols\SSH\ChannelShell.cs" />
+    <Compile Include="Net\Protocols\SSH\ChannelX11.cs" />
+    <Compile Include="Net\Protocols\SSH\Cipher.cs" />
+    <Compile Include="Net\Protocols\SSH\Compression.cs" />
+    <Compile Include="Net\Protocols\SSH\DH.cs" />
+    <Compile Include="Net\Protocols\SSH\DHG1.cs" />
+    <Compile Include="Net\Protocols\SSH\DHGEX.cs" />
+    <Compile Include="Net\Protocols\SSH\HASH.cs" />
+    <Compile Include="Net\Protocols\SSH\HostKey.cs" />
+    <Compile Include="Net\Protocols\SSH\HostKeyRepository.cs" />
+    <Compile Include="Net\Protocols\SSH\Identity.cs" />
+    <Compile Include="Net\Protocols\SSH\IdentityFile.cs" />
+    <Compile Include="Net\Protocols\SSH\IO.cs" />
+    <Compile Include="Net\Protocols\SSH\jce\AES128CBC.cs" />
+    <Compile Include="Net\Protocols\SSH\jce\BlowfishCBC.cs" />
+    <Compile Include="Net\Protocols\SSH\jce\DH.cs" />
+    <Compile Include="Net\Protocols\SSH\jce\KeyPairGenDSA.cs" />
+    <Compile Include="Net\Protocols\SSH\jce\KeyPairGenRSA.cs" />
+    <Compile Include="Net\Protocols\SSH\jce\MD5.cs" />
+    <Compile Include="Net\Protocols\SSH\jce\Random.cs" />
+    <Compile Include="Net\Protocols\SSH\jce\SHA1.cs" />
+    <Compile Include="Net\Protocols\SSH\jce\SignatureDSA.cs" />
+    <Compile Include="Net\Protocols\SSH\jce\SignatureRSA.cs" />
+    <Compile Include="Net\Protocols\SSH\jce\TripleDESCBC.cs" />
+    <Compile Include="Net\Protocols\SSH\JSch.cs" />
+    <Compile Include="Net\Protocols\SSH\JSchAuthCancelException.cs" />
+    <Compile Include="Net\Protocols\SSH\JSchException.cs" />
+    <Compile Include="Net\Protocols\SSH\JSchPartialAuthException.cs" />
+    <Compile Include="Net\Protocols\SSH\KeyExchange.cs" />
+    <Compile Include="Net\Protocols\SSH\KeyPair.cs" />
+    <Compile Include="Net\Protocols\SSH\KeyPairDSA.cs" />
+    <Compile Include="Net\Protocols\SSH\KeyPairGenDSA.cs" />
+    <Compile Include="Net\Protocols\SSH\KeyPairGenRSA.cs" />
+    <Compile Include="Net\Protocols\SSH\KeyPairRSA.cs" />
+    <Compile Include="Net\Protocols\SSH\KnownHosts.cs" />
+    <Compile Include="Net\Protocols\SSH\MAC.cs" />
+    <Compile Include="Net\Protocols\SSH\Packet.cs" />
+    <Compile Include="Net\Protocols\SSH\PortWatcher.cs" />
+    <Compile Include="Net\Protocols\SSH\Proxy.cs" />
+    <Compile Include="Net\Protocols\SSH\Random.cs" />
+    <Compile Include="Net\Protocols\SSH\Request.cs" />
+    <Compile Include="Net\Protocols\SSH\RequestExec.cs" />
+    <Compile Include="Net\Protocols\SSH\RequestPtyReq.cs" />
+    <Compile Include="Net\Protocols\SSH\RequestSftp.cs" />
+    <Compile Include="Net\Protocols\SSH\RequestShell.cs" />
+    <Compile Include="Net\Protocols\SSH\RequestSignal.cs" />
+    <Compile Include="Net\Protocols\SSH\RequestWindowChange.cs" />
+    <Compile Include="Net\Protocols\SSH\RequestX11.cs" />
+    <Compile Include="Net\Protocols\SSH\Session.cs" />
+    <Compile Include="Net\Protocols\SSH\SftpATTRS.cs" />
+    <Compile Include="Net\Protocols\SSH\SftpException.cs" />
+    <Compile Include="Net\Protocols\SSH\SftpProgressMonitor.cs" />
+    <Compile Include="Net\Protocols\SSH\SignatureDSA.cs" />
+    <Compile Include="Net\Protocols\SSH\SignatureRSA.cs" />
+    <Compile Include="Net\Protocols\SSH\SocketFactory.cs" />
+    <Compile Include="Net\Protocols\SSH\UIKeyboardInteractive.cs" />
+    <Compile Include="Net\Protocols\SSH\UserAuth.cs" />
+    <Compile Include="Net\Protocols\SSH\UserAuthKeyboardInteractive.cs" />
+    <Compile Include="Net\Protocols\SSH\UserAuthNone.cs" />
+    <Compile Include="Net\Protocols\SSH\UserAuthPassword.cs" />
+    <Compile Include="Net\Protocols\SSH\UserAuthPublicKey.cs" />
+    <Compile Include="Net\Protocols\SSH\UserInfo.cs" />
+    <Compile Include="Net\Protocols\SSH\Util.cs" />
+    <Compile Include="Net\Protocols\Streams\PipedInputStream.cs" />
+    <Compile Include="Net\Protocols\Streams\PipedOuputStream.cs" />
+    <Compile Include="Net\Protocols\Streams\SshStream.cs" />
+    <Compile Include="Net\Protocols\Telnet\AsciiByte.cs" />
+    <Compile Include="Net\Protocols\Telnet\ByteBuffer.cs" />
+    <Compile Include="Net\Protocols\Telnet\TelnetClient.cs" />
+    <Compile Include="Net\Protocols\Telnet\TelnetCommand.cs" />
+    <Compile Include="Net\Protocols\Telnet\TelnetCommandEventArgs.cs" />
+    <Compile Include="Net\Protocols\Telnet\TelnetCommandEventHandler.cs" />
+    <Compile Include="Net\Protocols\Telnet\TelnetListener.cs" />
+    <Compile Include="Net\Protocols\Telnet\TelnetListenerEventHandler.cs" />
+    <Compile Include="Net\Protocols\Telnet\TelnetOption.cs" />
+    <Compile Include="Net\Protocols\Telnet\TelnetOptionEventArgs.cs" />
+    <Compile Include="Net\Protocols\Telnet\TelnetOptionEventHandler.cs" />
+    <Compile Include="Net\Protocols\Telnet\TelnetOptionLookup.cs" />
+    <Compile Include="Net\Protocols\Telnet\TelnetPacket.cs" />
+    <Compile Include="Net\Protocols\Telnet\TelnetPacketType.cs" />
+    <Compile Include="Net\Protocols\Telnet\TelnetParser.cs" />
+    <Compile Include="Net\Protocols\Telnet\TelnetParserState.cs" />
+    <Compile Include="Net\Protocols\Telnet\TelnetStream.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Runtime\Application\Common\Collections.cs" />
+    <Compile Include="Runtime\Application\Common\FilterExpression.cs" />
+    <Compile Include="Runtime\Application\Common\Parameter.cs" />
+    <Compile Include="Runtime\Application\Common\SortExpression.cs" />
+    <Compile Include="Runtime\Application\Services\AddIn.cs" />
+    <Compile Include="Runtime\Application\Services\AddInCollection.cs" />
+    <Compile Include="Runtime\Application\Services\AddInHandler.cs" />
+    <Compile Include="Runtime\Application\Services\AssemblyNavigator.cs" />
+    <Compile Include="Runtime\Application\Services\Intance.cs" />
+    <Compile Include="Runtime\Application\Services\PlugInServices.cs" />
+    <Compile Include="Runtime\Compiler\DotNetCompiler.cs" />
+    <Compile Include="Runtime\Reflection\Reflecter.cs" />
+    <Compile Include="Runtime\Reflection\Types\Converter.cs" />
+    <Compile Include="Security\Cryptography\AES256.cs" />
+    <Compile Include="Security\Cryptography\Hash.cs" />
+    <Compile Include="Security\Cryptography\RandomPassword.cs" />
+    <Compile Include="Security\Cryptography\SymetricCrypt.cs" />
+    <Compile Include="Security\NTLM\NTLogin.cs" />
+    <Compile Include="Security\SSL\Certificates.cs" />
+    <Compile Include="Text\Input.cs" />
+    <Compile Include="Text\InputValidator.cs" />
+    <Compile Include="Text\Parsing\ArithmeticOperator.cs" />
+    <Compile Include="Text\Parsing\BoolOperand.cs" />
+    <Compile Include="Text\Parsing\ComparisionOperator.cs" />
+    <Compile Include="Text\Parsing\DecimalOperand.cs" />
+    <Compile Include="Text\Parsing\DoubleOperand.cs" />
+    <Compile Include="Text\Parsing\Enums.cs" />
+    <Compile Include="Text\Parsing\Interfaces.cs" />
+    <Compile Include="Text\Parsing\LogicalOperator.cs" />
+    <Compile Include="Text\Parsing\LongOperand.cs" />
+    <Compile Include="Text\Parsing\Operand.cs" />
+    <Compile Include="Text\Parsing\OperandHelper.cs" />
+    <Compile Include="Text\Parsing\Operator.cs" />
+    <Compile Include="Text\Parsing\OperatorHelper.cs" />
+    <Compile Include="Text\Parsing\Parse.cs" />
+    <Compile Include="Text\Parsing\ParseLanguage.cs" />
+    <Compile Include="Text\Parsing\ParseLanguageSyntax.cs" />
+    <Compile Include="Text\Parsing\PosFixNotationException.cs" />
+    <Compile Include="Text\Parsing\PostFixNotation.cs" />
+    <Compile Include="Text\Parsing\Token.cs" />
+    <Compile Include="Text\Parsing\TokenEnumerator.cs" />
+    <Compile Include="Text\Parsing\Tokenizer.cs" />
+    <Compile Include="Win\WinAPI32.cs" />
+    <Compile Include="Xml\Navigator.cs" />
+    <Compile Include="Xml\Serializer.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="C\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <None Include="Properties\launchSettings.json" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Este proyecto hace referencia a los paquetes NuGet que faltan en este equipo. Use la restauración de paquetes NuGet para descargarlos. Para obtener más información, consulte http://go.microsoft.com/fwlink/?LinkID=322105. El archivo que falta es {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\..\packages\MatBlazor.2.8.0\build\MatBlazor.props')" Text="$([System.String]::Format('$(ErrorText)', '..\..\packages\MatBlazor.2.8.0\build\MatBlazor.props'))" />
+    <Error Condition="!Exists('..\..\packages\BlazorInputFile.0.2.0\build\BlazorInputFile.props')" Text="$([System.String]::Format('$(ErrorText)', '..\..\packages\BlazorInputFile.0.2.0\build\BlazorInputFile.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
